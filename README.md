@@ -1,6 +1,6 @@
 <div align="center">
   
-# 🌊 Binance Orderflow Terminal
+# 🌊 U3 Flow
 **Real-Time Orderbook and Trade Tape Visualization using Vite & React**
 
 ![React](https://img.shields.io/badge/React-18-blue)
@@ -11,7 +11,7 @@
 
 ## 📌 Project Overview
 
-The **Binance Orderflow Terminal** is a high-performance, real-time web application built with React and Vite. It directly connects to the Binance WebSocket API to visualize live market microstructure data, including order book depth and real-time trade tape.
+**U3 Flow** is a high-performance, real-time web application built with React and Vite. It directly connects to the Binance WebSocket API to visualize live market microstructure data, including order book depth and real-time trade tape.
 
 ---
 
